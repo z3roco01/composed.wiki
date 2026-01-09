@@ -1,4 +1,4 @@
-(You can also look at my mod [Lifed](https://github.com/z3roco01/lifed/blob/master/src/main/java/z3roco01/lifed/config/LifedConfig.java) for more)
+(You can also look at my mod [Lifed](https://github.com/z3roco01/lifed/blob/master/src/main/java/z3roco01/lifed/config/LifedConfig.java) for more)<br>
 A simple config that will store one int with a comment above it
 ```java
 public class ExampleConfig {
