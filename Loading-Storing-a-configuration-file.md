@@ -21,3 +21,10 @@ public class Mod implements ModInitializer {
     }
 }
 ```
+You can also store an updated config file if needed.
+```java
+/*
+    Do something to the values in config
+*/
+ConfigFile.store("./config/example.conf", config)
+```
