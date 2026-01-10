@@ -1,1 +1,1 @@
-Welcome to the composed wiki!
+See [Getting Started](https://github.com/z3roco01/composed/wiki/Getting-Started).
