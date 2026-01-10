@@ -6,11 +6,11 @@ repositories {
     maven { url 'https://jitpack.io' }
 }
 ```
-Then add this line to your `dependancies`, replacing `VERSION` with the most recent version, found in either [releases](https://github.com/z3roco01/composed/releases) or the [README.md](https://github.com/z3roco01/composed/blob/master/README.md)
+Then add this line to your `dependancies`, replacing `VERSION` with the most recent version, found in either [releases](https://github.com/z3roco01/composed/releases) or the [README.md](https://github.com/z3roco01/composed/blob/master/README.md) or the [Modrinth page](https://modrinth.com/mod/composed)
 ```groovy
 modApi ("com.github.z3roco01:composed:VERSION")
 ```
-If you want the mod to be packaged with your mod ( needed now since modrinth hasn't reviewed it... ) you can replace that line with this:
+If you want the mod to be packaged with your mod you can replace that line with this:
 ```groovy
 include modApi("com.github.z3roco01:composed:VERSION")
 ``` 
