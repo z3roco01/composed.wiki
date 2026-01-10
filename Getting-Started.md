@@ -14,3 +14,4 @@ If you want the mod to be packaged with your mod ( needed now since modrinth has
 ```groovy
 include modApi("com.github.z3roco01:composed:VERSION")
 ``` 
+Next see [Making a Configuration Class](https://github.com/z3roco01/composed/wiki/Making-a-Configuration-Class) and [Loading/Storing a Configuration File](https://github.com/z3roco01/composed/wiki/Loading-Storing-a-configuration-file)
