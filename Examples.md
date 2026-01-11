@@ -1,6 +1,8 @@
 (You can also look at my mod [Lifed](https://github.com/z3roco01/lifed/blob/master/src/main/java/z3roco01/lifed/config/LifedConfig.java) for more)<br>
 A simple config that will store one int with a comment above it
 ```java
+import z3roco01.composed.annotation.*;
+
 public class ExampleConfig {
     @Comment(comment = "should we kill them all")
     @ConfigProperty
@@ -9,6 +11,8 @@ public class ExampleConfig {
 ```
 To then load and save the config:
 ```java
+import z3roco01.composed.file.ConfigFile;
+
 public class ModMain implements ModInitializer {
     public static final ExampleConfig config = new ExampleConfig();
     
