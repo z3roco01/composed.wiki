@@ -10,7 +10,7 @@ key="string value"
 ```
 
 # Numbers
-Numbers are analogous to any of the whole number types (`byte`, `short`, `int`, `long`, and their non primitive types). They will be capped at the limit of the underlying type.
+Numbers are analogous to any of the whole number types (`byte`, `short`, `int`, `long`, and their class types). They will be capped at the limit of the underlying type.
 ```
 key=123456
 ```
