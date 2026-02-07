@@ -18,3 +18,6 @@ Any types that are not listed here will be ignored<br>
 - `Item`
 - `Block`
 - `StatusEffect`
+
+## ArrayLists
+You can have an ArrayList of any of these types. The array list does not need any elements to function, but must at least be creates with `new ArrayList<>()`
