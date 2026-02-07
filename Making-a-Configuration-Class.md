@@ -15,6 +15,9 @@ Any types that are not listed here will be ignored<br>
 - `double`/`Double`
 - `boolean`/`Boolean`
 - `String`
+
+## Registry Types
+These are types which need to perform a lookup into a Minecraft Registry. The currently implemented ones are:
 - `Item`
 - `Block`
 - `StatusEffect`
