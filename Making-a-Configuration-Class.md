@@ -5,7 +5,8 @@ Any class can be used as a configuration class, as long as it contains at least 
 The `@Comment` annotation can be used to add a comment above the property in the configuration file. To add a comment, add the line `@Comment(comment = "COMMENT")` filling the string with your actual comment.
 
 # Supported Types
-Any types that are not listed here will be ignored
+Any types that are not listed here will be ignored<br>
+**Every field MUST have a default value**
 - `byte`/`Byte`
 - `short`/`Short`
 - `int`/`Integer`
